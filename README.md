@@ -4,7 +4,7 @@ Database migrations written in Go, forked from [golang-migrate/migrate](https://
 and trimmed down for MWF-CLOUD.
 
 Only the [PGX v5](database/pgx/v5) database driver (`pgx5`) and the
-[file](source/file) / [iofs](source/iofs) migration sources are kept. There is no CLI.
+[file](source/file) / [iofs](source/iofs) migration sources are kept.
 
 ## Usage
 
@@ -28,6 +28,16 @@ if err := m.Up(); err != nil && err != migrate.ErrNoChange {
 ```
 
 Migrations embedded with `embed.FS` go through the `iofs` source instead of `file`.
+
+## CLI
+
+```sh
+make build            # -> build/migrate
+
+./build/migrate -source file://migrations -database 'pgx5://user:pass@localhost:5432/db?sslmode=disable' up
+```
+
+See [cmd/migrate](cmd/migrate) for details.
 
 ## Development
 
