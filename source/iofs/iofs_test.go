@@ -5,8 +5,8 @@ package iofs_test
 import (
 	"testing"
 
-	"github.com/golang-migrate/migrate/v4/source/iofs"
-	st "github.com/golang-migrate/migrate/v4/source/testing"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/iofs"
+	st "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/testing"
 )
 
 func Test(t *testing.T) {

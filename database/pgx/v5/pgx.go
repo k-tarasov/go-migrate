@@ -15,9 +15,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/golang-migrate/migrate/v4"
-	"github.com/golang-migrate/migrate/v4/database"
-	"github.com/golang-migrate/migrate/v4/database/multistmt"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/multistmt"
 	"github.com/jackc/pgerrcode"
 	"github.com/jackc/pgx/v5/pgconn"
 	_ "github.com/jackc/pgx/v5/stdlib"

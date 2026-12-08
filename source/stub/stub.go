@@ -6,7 +6,7 @@ import (
 	"io"
 	"os"
 
-	"github.com/golang-migrate/migrate/v4/source"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
 )
 
 func init() {

@@ -1,3 +1,3 @@
 # iofs
 
-https://pkg.go.dev/github.com/golang-migrate/migrate/v4/source/iofs
+https://pkg.go.dev/git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/iofs

@@ -10,7 +10,7 @@ import (
 	"path"
 	"strconv"
 
-	"github.com/golang-migrate/migrate/v4/source"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
 )
 
 type driver struct {

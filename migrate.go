@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/golang-migrate/migrate/v4/database"
-	iurl "github.com/golang-migrate/migrate/v4/internal/url"
-	"github.com/golang-migrate/migrate/v4/source"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database"
+	iurl "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/internal/url"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
 )
 
 // DefaultPrefetchMigrations sets the number of migrations to pre-read

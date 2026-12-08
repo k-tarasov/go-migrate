@@ -8,10 +8,14 @@ import (
 	"path/filepath"
 	"testing"
 
-	st "github.com/golang-migrate/migrate/v4/source/testing"
+	st "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/testing"
 )
 
 const scheme = "file://"
+
+// testURL builds a driver URL from a filesystem path; Windows needs the drive
+// letter kept after the scheme and forward slashes.
+func testURL(p string) string { return scheme + filepath.ToSlash(p) }
 
 func Test(t *testing.T) {
 	tmpDir := t.TempDir()
@@ -31,7 +35,7 @@ func Test(t *testing.T) {
 	mustWriteFile(t, tmpDir, "7_foobar.down.sql", "7 down")
 
 	f := &File{}
-	d, err := f.Open(scheme + tmpDir)
+	d, err := f.Open(testURL(tmpDir))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -50,7 +54,7 @@ func TestOpen(t *testing.T) {
 	}
 
 	f := &File{}
-	_, err := f.Open(scheme + tmpDir) // absolute path
+	_, err := f.Open(testURL(tmpDir)) // absolute path
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -127,7 +131,7 @@ func TestOpenWithDuplicateVersion(t *testing.T) {
 	mustWriteFile(t, tmpDir, "1_bar.up.sql", "") // 1 up
 
 	f := &File{}
-	_, err := f.Open(scheme + tmpDir)
+	_, err := f.Open(testURL(tmpDir))
 	if err == nil {
 		t.Fatal("expected err")
 	}
@@ -137,7 +141,7 @@ func TestClose(t *testing.T) {
 	tmpDir := t.TempDir()
 
 	f := &File{}
-	d, err := f.Open(scheme + tmpDir)
+	d, err := f.Open(testURL(tmpDir))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -174,7 +178,7 @@ func BenchmarkOpen(b *testing.B) {
 	b.ResetTimer()
 	for n := 0; n < b.N; n++ {
 		f := &File{}
-		_, err := f.Open(scheme + dir)
+		_, err := f.Open(testURL(dir))
 		if err != nil {
 			b.Error(err)
 		}
@@ -190,7 +194,7 @@ func BenchmarkNext(b *testing.B) {
 		}
 	}()
 	f := &File{}
-	d, _ := f.Open(scheme + dir)
+	d, _ := f.Open(testURL(dir))
 	b.ResetTimer()
 	v, err := d.First()
 	for n := 0; n < b.N; n++ {

@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"sync/atomic"
 
-	"github.com/golang-migrate/migrate/v4/database"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database"
 )
 
 func init() {

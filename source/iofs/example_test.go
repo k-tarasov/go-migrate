@@ -6,9 +6,9 @@ import (
 	"embed"
 	"log"
 
-	"github.com/golang-migrate/migrate/v4"
-	_ "github.com/golang-migrate/migrate/v4/database/postgres"
-	"github.com/golang-migrate/migrate/v4/source/iofs"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
+	_ "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/pgx/v5"
+	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/iofs"
 )
 
 //go:embed testdata/migrations/*.sql
@@ -19,7 +19,7 @@ func Example() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	m, err := migrate.NewWithSourceInstance("iofs", d, "postgres://postgres@localhost/postgres?sslmode=disable")
+	m, err := migrate.NewWithSourceInstance("iofs", d, "pgx5://postgres@localhost/postgres?sslmode=disable")
 	if err != nil {
 		log.Fatal(err)
 	}
