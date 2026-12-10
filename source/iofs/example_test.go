@@ -6,9 +6,9 @@ import (
 	"embed"
 	"log"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
-	_ "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/pgx/v5"
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/iofs"
+	"github.com/k-tarasov/go-migrate"
+	_ "github.com/k-tarasov/go-migrate/database/pgx/v5"
+	"github.com/k-tarasov/go-migrate/source/iofs"
 )
 
 //go:embed testdata/migrations/*.sql

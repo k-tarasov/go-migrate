@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/multistmt"
+	"github.com/k-tarasov/go-migrate/database/multistmt"
 )
 
 const maxMigrationSize = 1024

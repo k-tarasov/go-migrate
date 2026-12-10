@@ -11,9 +11,9 @@ import (
 	"syscall"
 	"time"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database"
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
+	"github.com/k-tarasov/go-migrate"
+	"github.com/k-tarasov/go-migrate/database"
+	"github.com/k-tarasov/go-migrate/source"
 )
 
 const (

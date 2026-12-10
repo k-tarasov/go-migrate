@@ -15,12 +15,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database"
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/multistmt"
 	"github.com/jackc/pgerrcode"
 	"github.com/jackc/pgx/v5/pgconn"
 	_ "github.com/jackc/pgx/v5/stdlib"
+	"github.com/k-tarasov/go-migrate"
+	"github.com/k-tarasov/go-migrate/database"
+	"github.com/k-tarasov/go-migrate/database/multistmt"
 )
 
 func init() {

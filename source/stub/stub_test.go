@@ -3,8 +3,8 @@ package stub
 import (
 	"testing"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
-	st "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/testing"
+	"github.com/k-tarasov/go-migrate/source"
+	st "github.com/k-tarasov/go-migrate/source/testing"
 )
 
 func Test(t *testing.T) {

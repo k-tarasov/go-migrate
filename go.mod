@@ -1,6 +1,6 @@
-module git.vimpelcom.ru/products/mwf-cloud/libs/migrate
+module github.com/k-tarasov/go-migrate
 
-go 1.26.0
+go 1.27.4
 
 require (
 	github.com/jackc/pgerrcode v0.0.0-20250907135507-afb5586c32a6

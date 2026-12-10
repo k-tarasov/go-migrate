@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	st "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/testing"
+	st "github.com/k-tarasov/go-migrate/source/testing"
 )
 
 const scheme = "file://"

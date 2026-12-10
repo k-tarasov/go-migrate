@@ -9,7 +9,7 @@ import (
 	"io"
 	"sync"
 
-	iurl "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/internal/url"
+	iurl "github.com/k-tarasov/go-migrate/internal/url"
 )
 
 var (

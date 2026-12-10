@@ -8,7 +8,7 @@ import (
 	"os"
 	"testing"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
+	"github.com/k-tarasov/go-migrate/source"
 )
 
 // Test runs tests against source implementations.

@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
-	_ "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/pgx/v5"
-	_ "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/file"
+	"github.com/k-tarasov/go-migrate"
+	_ "github.com/k-tarasov/go-migrate/database/pgx/v5"
+	_ "github.com/k-tarasov/go-migrate/source/file"
 )
 
 var (

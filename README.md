@@ -10,9 +10,9 @@ Only the [PGX v5](database/pgx/v5) database driver (`pgx5`) and the
 
 ```go
 import (
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate"
-	_ "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/database/pgx/v5"
-	_ "git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/file"
+	"github.com/k-tarasov/go-migrate"
+	_ "github.com/k-tarasov/go-migrate/database/pgx/v5"
+	_ "github.com/k-tarasov/go-migrate/source/file"
 )
 
 m, err := migrate.New(

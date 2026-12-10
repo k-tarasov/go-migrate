@@ -5,8 +5,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source"
-	"git.vimpelcom.ru/products/mwf-cloud/libs/migrate/source/iofs"
+	"github.com/k-tarasov/go-migrate/source"
+	"github.com/k-tarasov/go-migrate/source/iofs"
 )
 
 func init() {
